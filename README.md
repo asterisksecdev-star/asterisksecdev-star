@@ -1,89 +1,75 @@
-<table>
-  <tr>
-    <td width="180" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/asterisksecdev-star/asterisksecdev-star/main/asterisksecdev-profile-square.jpg" width="150" height="150" style="object-fit: cover; border-radius: 12px;" alt="Asterisksecdev profile portrait" />
-    </td>
-    <td valign="middle">
-      <h1>Asterisksecdev</h1>
-      <strong>Software Developer · Android &amp; Windows Applications · Software Engineering</strong>
-      <p>Building practical software experiences across mobile and desktop platforms.</p>
-      <a href="https://github.com/asterisksecdev-star">GitHub Profile</a>
-    </td>
-  </tr>
-</table><div align="center">Asterisksecdev
-Software Developer · Android & Windows Applications · Software Engineering
-Building practical software experiences across mobile and desktop platforms.
+<div align="center">
+  <img src="https://pub-9c1a90ff651d446cbf9f02b8da85d9c3.r2.dev/Assets/Asterisk.jpeg" width="160" height="160" alt="Asterisksecdev profile image">  <h1>ASTERISKSECDEV</h1>
+  <p><strong>Software Developer · Android &amp; Windows Applications · Software Engineering</strong></p>
+  <p>Building practical software experiences across mobile and desktop platforms.</p>  <p>
+    <a href="https://github.com/asterisksecdev-star">GitHub Profile</a>
+    &nbsp;·&nbsp;
+    <a href="https://play.google.com/store/apps/details?id=com.asterdoc.app&amp;pcampaignid=web_share">Asterine on Google Play</a>
+    &nbsp;·&nbsp;
+    <a href="https://apps.microsoft.com/detail/9NP6934XM9S8?hl=en-us&amp;gl=US&amp;ocid=pdpshare">PasteFix on Microsoft Store</a>
+  </p>
+</div>👋 About Me
+I'm a software developer interested in building useful, reliable, and user-friendly applications for Android and Windows.
 
-
-
-</div>About
-I am a software developer focused on designing, building, and improving applications for Android and Windows. My work spans application development, user-interface implementation, software engineering, and integrating platform services.
-
-I enjoy turning ideas into useful products, refining the user experience, and learning through building and shipping software.
-Technology Stack
-Programming Languages
+My work focuses on application development, interface implementation, software engineering, and integrating platform services to create practical digital tools.
+- 📱 Developing applications for Android.
+- 🖥️ Building desktop experiences for Windows.
+- 🧩 Exploring software engineering and application architecture.
+- 🚀 Improving products through practical features and continuous development.
+🛠️ Tech Stack
+Languages
 <p>
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C sharp" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Visual_Basic-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="Visual Basic" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C sharp">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Visual_Basic-512BD4?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Basic">
 </p>Platforms & Tools
 <p>
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Google_AdMob-EA4335?style=flat-square&logo=google&logoColor=white" alt="Google AdMob" />
-  <img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" alt="Gradle" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</p>Published Applications
-Applications developed and released for public distribution.
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
+  <img src="https://img.shields.io/badge/Google_AdMob-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Google AdMob">
+  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</p>🚀 Featured Projects
 <table>
   <tr>
-    <td width="50%" valign="top" align="center">
+    <td width="50%" align="center">
+      <img src="https://pub-9c1a90ff651d446cbf9f02b8da85d9c3.r2.dev/Assets/asterine-logo.ico" width="96" height="96" alt="Asterine app icon">
       <h3>Asterine</h3>
-      <p><strong>Android · Document Productivity</strong></p>
-      <p><img src="./asterine-logo.ico" width="128" height="128" alt="Asterine app icon" /></p>
-      <p>A document toolkit for reading, scanning, searching, and managing files, with tools for everyday document workflows.</p>
-      <p>
-        <a href="https://play.google.com/store/apps/details?id=com.asterdoc.app&pcampaignid=web_share">
-          <img src="https://img.shields.io/badge/Google_Play-View_App-414141?style=for-the-badge&logo=google-play" alt="Get Asterine on Google Play" />
-        </a>
-      </p>
+      <p>An Android document productivity toolkit designed to make everyday document tasks easier.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.asterdoc.app&amp;pcampaignid=web_share"><strong>Get it on Google Play →</strong></a>
     </td>
-    <td width="50%" valign="top" align="center">
+    <td width="50%" align="center">
+      <img src="https://pub-9c1a90ff651d446cbf9f02b8da85d9c3.r2.dev/Assets/pastefix.png" width="96" height="96" alt="PasteFix app icon">
       <h3>PasteFix</h3>
-      <p><strong>Windows · Desktop Productivity</strong></p>
-      <p><img src="./pastefix.png" width="128" height="128" alt="PasteFix app icon" /></p>
-      <p>A Windows desktop application published through the Microsoft Store.</p>
-      <p>
-        <a href="https://apps.microsoft.com/detail/9NP6934XM9S8?hl=en-us&gl=US&ocid=pdpshare">
-          <img src="https://img.shields.io/badge/Microsoft_Store-View_App-0078D4?style=for-the-badge&logo=microsoft" alt="View PasteFix on Microsoft Store" />
-        </a>
-      </p>
+      <p>A Windows desktop productivity application built to provide a practical clipboard and text workflow.</p>
+      <a href="https://apps.microsoft.com/detail/9NP6934XM9S8?hl=en-us&amp;gl=US&amp;ocid=pdpshare"><strong>Get it on Microsoft Store →</strong></a>
     </td>
   </tr>
-</table>GitHub Overview
+</table>📊 GitHub Stats
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=asterisksecdev-star&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asterisksecdev-star&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=asterisksecdev-star&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</div>Connect
-<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=asterisksecdev-star&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" alt="GitHub statistics">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asterisksecdev-star&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Most used languages">
+</div>🔥 Contribution Streak
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=asterisksecdev-star&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+</div>🌐 Connect
+<div align="center">
   <a href="https://github.com/asterisksecdev-star">
-    <img src="https://img.shields.io/badge/GitHub-@asterisksecdev--star-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+    <img src="https://img.shields.io/badge/GitHub-asterisksecdev--star-181717?style=for-the-badge&logo=github" alt="GitHub profile">
   </a>
-  <a href="https://play.google.com/store/apps/details?id=com.asterdoc.app">
-    <img src="https://img.shields.io/badge/Asterine-Google_Play-414141?style=for-the-badge&logo=google-play" alt="Asterine on Google Play" />
+  <a href="https://play.google.com/store/apps/details?id=com.asterdoc.app&amp;pcampaignid=web_share">
+    <img src="https://img.shields.io/badge/Google_Play-Asterine-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Asterine on Google Play">
   </a>
-  <a href="https://apps.microsoft.com/detail/9NP6934XM9S8?hl=en-us&gl=US&ocid=pdpshare">
-    <img src="https://img.shields.io/badge/PasteFix-Microsoft_Store-0078D4?style=for-the-badge&logo=microsoft" alt="PasteFix on Microsoft Store" />
+  <a href="https://apps.microsoft.com/detail/9NP6934XM9S8?hl=en-us&amp;gl=US&amp;ocid=pdpshare">
+    <img src="https://img.shields.io/badge/Microsoft_Store-PasteFix-0078D4?style=for-the-badge&logo=microsoftstore&logoColor=white" alt="PasteFix on Microsoft Store">
   </a>
-</p><div align="center">
-  <sub>Building, learning, and shipping software.</sub>
+</div><div align="center">
+  <sub>Thanks for visiting my profile. Feel free to explore my projects and follow my development journey.</sub>
 </div>
