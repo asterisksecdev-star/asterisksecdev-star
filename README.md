@@ -1,21 +1,102 @@
-
+<div align="center">
 
 # Asterisksecdev
 
-\<table>   \<tr>     \<td width="180" valign="top">       \<img src="assets/asterisksecdev-profile-square.jpg" width="160" alt="Asterisksecdev profile portrait" />     \</td>     \<td valign="middle">       \<h2>Software Developer\</h2>       \<strong>Android | Windows | Software Engineering\</strong>       \<p>Welcome to my GitHub profile. I'm a developer passionate about programming, application development, and building practical digital solutions.\</p>       \<p>Currently developing \<strong>Asterine\</strong> and \<strong>PasteFix\</strong>.\</p>       \<p>Focused on learning, problem-solving, and turning ideas into working software.\</p>     \</td>   \</tr> \</table>
+**Software Developer · Android & Windows Applications**
+
+Building practical software, learning continuously, and turning ideas into useful digital products.
+
+</div>
+
+<table>
+  <tr>
+    <td width="180" valign="top">
+      <img src="assets/asterisksecdev-profile.jpg" width="160" alt="Asterisksecdev profile portrait">
+    </td>
+    <td valign="middle">
+      <h3>About Me</h3>
+      <p>I'm a software developer interested in application development, programming, and solving practical problems through technology.</p>
+      <p>Currently working on <strong>Asterine</strong> and <strong>PasteFix</strong>.</p>
+      <p>My interests include Android development, Windows applications, and exploring different programming languages.</p>
+      <p><a href="https://github.com/asterisksecdev-star">GitHub Profile</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## Programming Languages
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)" alt="C" />
-&#x20; \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" alt="C++" />
-&#x20; \<img src="[https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=csharp\&logoColor=white)" alt="C Sharp" />
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5" />
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript" />
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python" />
-&#x20; \<img src="[https://img.shields.io/badge/Visual%20Basic-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/Visual%20Basic-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" alt="Visual Basic" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Visual%20Basic-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Visual Basic">
+</p>
 
+## Technologies & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
+  <img src="https://img.shields.io/badge/Google%20AdMob-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google AdMob">
+  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
+</p>
+
+---
+
+## Featured Projects
+
+### Asterine
+
+An Android application for viewing and working with documents.
+
+- PDF and Excel document viewing
+- Document utility features
+- Google AdMob integration
+
+[View Asterine on Google Play](https://play.google.com/store/apps/details?id=com.asterdoc.app)
+
+### PasteFix
+
+A Windows application focused on productivity and document-related functionality.
+
+- Windows application development
+- Microsoft Store distribution
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=asterisksecdev-star&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asterisksecdev-star&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages">
+</p>
+
+## Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=asterisksecdev-star&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+</p>
+
+---
+
+## Connect
+
+<p>
+  <a href="https://github.com/asterisksecdev-star">
+    <img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile">
+  </a>
+</p>
+
+<div align="center">
+
+*Building. Learning. Creating. Improving.*
+
+</div>
