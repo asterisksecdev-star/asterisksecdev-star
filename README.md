@@ -11,7 +11,7 @@ Building practical software, learning continuously, and turning ideas into usefu
 <table>
   <tr>
     <td width="180" valign="top">
-      <img src="assets/asterisksecdev-profile-square.jpg" width="160" alt="Asterisksecdev profile portrait">
+      <img src="https://github.com/asterisksecdev-star/asterisksecdev-star/blob/main/asterisksecdev-profile-square.jpg" width="160" alt="Asterisksecdev profile portrait">
     </td>
     <td valign="middle">
       <h3>About Me</h3>
