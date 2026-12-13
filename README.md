@@ -1,20 +1,27 @@
 # 👋 Hi, I'm Asterisksecdev!
 
-### 💻 Developer | Android & Application Development | Technology Enthusiast
+### 💻 Android Developer | Application Developer | Technology Enthusiast
 
-Welcome to my GitHub profile! I'm a developer passionate about building useful applications, exploring modern technologies, and creating digital solutions that make everyday tasks easier.
+Welcome to my GitHub profile! I'm passionate about building useful applications, exploring modern technologies, and creating digital solutions that make everyday tasks easier.
 
 - 🔭 Currently working on **Asterine** and **PasteFix**
-- 📱 Interested in Android and cross-platform application development
-- 🌱 Continuously learning and improving my development skills
+- 📱 Interested in Android and Windows application development
+- 🌱 Always learning and improving my development skills
 - 🚀 Building practical software solutions
-- 💡 Interested in software engineering, cloud technologies, and application monetization
+- 💡 Exploring cloud technologies, software engineering, and app monetization
 
 ---
 
 ## 🛠️ Tech Stack
 
-\<p> \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Google_AdMob-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/Google_AdMob-4285F4?style=for-the-badge\&logo=google\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge\&logo=gradle\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Google_AdMob-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 
 ---
 
@@ -28,11 +35,11 @@ An Android application designed to help users browse and manage documents.
 - Useful document tools
 - Google AdMob integration
 
-🔗 [Google Play](https://play.google.com/store/apps/details?id=com.asterdoc.app)
+[View Asterine on Google Play](https://play.google.com/store/apps/details?id=com.asterdoc.app)
 
 ### 🖥️ PasteFix
 
-A Windows application project focused on providing useful productivity functionality.
+A Windows application focused on productivity and useful document-related functionality.
 
 - Windows application development
 - Microsoft Store distribution
@@ -41,24 +48,31 @@ A Windows application project focused on providing useful productivity functiona
 
 ## 📊 GitHub Statistics
 
-
-
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=asterisksecdev-star&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asterisksecdev-star&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+</p>
 
 ---
 
 ## 🔥 Contribution Streak
 
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=asterisksecdev-star&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-
-
-\<!-- Add your LinkedIn, email, portfolio, and other social links here -->
+<p>
+  <a href="https://github.com/asterisksecdev-star">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and follow my development journey.
+<p align="center">
+  ⭐ Thanks for visiting my profile! Feel free to explore my repositories and follow my development journey.
+</p>
