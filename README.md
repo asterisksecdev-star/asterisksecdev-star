@@ -44,17 +44,6 @@ PasteFix
 A Windows application focused on productivity and document-related functionality.
 - Windows application development
 - Microsoft Store distribution
-📱 My Applications
-Asterine — Android
-<a href="https://play.google.com/store/apps/details?id=com.asterdoc.app&pcampaignid=web_share">
-  <img src="https://play-lh.googleusercontent.com/A9gO_Nkk4xBdYsgOccOLBbiWWnVKVZWBTbeBuPkXJno42o_wvt1J1BKTnC9ifS6oLzx8VJtEYQX8ppUudmidKw=w526-h296" alt="Asterine home screen preview" width="180">
-  <img src="https://play-lh.googleusercontent.com/NVeXENSwU9NQzrMYVCMcGY1vkedTZNpv4wzlS1wWNkJLVrYrH5jGPlK_IqmwcHZHNZJQgh-0BbqXh9d2mq9_lg=w526-h296" alt="Asterine quick tools preview" width="180">
-  <img src="https://play-lh.googleusercontent.com/-03nkU_utYjLcBUc0gDD7QOX5BfL8C-6AuKfEnhZBLLauRcvdoxJhDN6lJM7UgTbtt_b6owQLFXbyubZt2Lt4Q=w526-h296" alt="Asterine document tools preview" width="180">
-</a>Get Asterine on Google Play
-PasteFix — Windows
-View PasteFix on Microsoft Store
-
-PasteFix preview image: upload a screenshot of the app and I can add it here.
 GitHub Statistics
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=asterisksecdev-star&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics">
