@@ -44,40 +44,26 @@ Programming Languages
 Applications developed and released for public distribution.
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Asterine</h3>
-      <p align="center">
-        <strong>Android · Document Productivity</strong><br />
-        <img src="https://img.shields.io/badge/Status-Published-2EA44F?style=flat-square" alt="Published" />
-      </p>
+    <td width="50%" valign="top" align="center">
+      <h3>Asterine</h3>
+      <p><strong>Android · Document Productivity</strong></p>
+      <p><img src="./asterine-logo.ico" width="128" height="128" alt="Asterine app icon" /></p>
       <p>A document toolkit for reading, scanning, searching, and managing files, with tools for everyday document workflows.</p>
-      <p align="center">
-        <a href="https://play.google.com/store/apps/details?id=com.asterdoc.app">
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.asterdoc.app&pcampaignid=web_share">
           <img src="https://img.shields.io/badge/Google_Play-View_App-414141?style=for-the-badge&logo=google-play" alt="Get Asterine on Google Play" />
         </a>
       </p>
-      <p align="center"><strong>Store previews</strong></p>
-      <p align="center">
-        <a href="https://play-lh.googleusercontent.com/A9gO_Nkk4xBdYsgOccOLBbiWWnVKVZWBTbeBuPkXJno42o_wvt1J1BKTnC9ifS6oLzx8VJtEYQX8ppUudmidKw=w526-h296">
-          <img src="https://play-lh.googleusercontent.com/A9gO_Nkk4xBdYsgOccOLBbiWWnVKVZWBTbeBuPkXJno42o_wvt1J1BKTnC9ifS6oLzx8VJtEYQX8ppUudmidKw=w526-h296" width="95%" alt="Asterine app home screen preview" />
-        </a>
-      </p>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">PasteFix</h3>
-      <p align="center">
-        <strong>Windows · Desktop Productivity</strong><br />
-        <img src="https://img.shields.io/badge/Status-Published-2EA44F?style=flat-square" alt="Published" />
-      </p>
+    <td width="50%" valign="top" align="center">
+      <h3>PasteFix</h3>
+      <p><strong>Windows · Desktop Productivity</strong></p>
+      <p><img src="./pastefix.png" width="128" height="128" alt="PasteFix app icon" /></p>
       <p>A Windows desktop application published through the Microsoft Store.</p>
-      <p align="center">
+      <p>
         <a href="https://apps.microsoft.com/detail/9NP6934XM9S8?hl=en-us&gl=US&ocid=pdpshare">
           <img src="https://img.shields.io/badge/Microsoft_Store-View_App-0078D4?style=for-the-badge&logo=microsoft" alt="View PasteFix on Microsoft Store" />
         </a>
-      </p>
-      <p align="center"><strong>App preview</strong></p>
-      <p align="center">
-        <img src="pastefix-preview.png" width="95%" alt="PasteFix Windows desktop application screenshot" />
       </p>
     </td>
   </tr>
