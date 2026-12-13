@@ -62,16 +62,6 @@ Applications developed and released for public distribution.
           <img src="https://play-lh.googleusercontent.com/A9gO_Nkk4xBdYsgOccOLBbiWWnVKVZWBTbeBuPkXJno42o_wvt1J1BKTnC9ifS6oLzx8VJtEYQX8ppUudmidKw=w526-h296" width="95%" alt="Asterine app home screen preview" />
         </a>
       </p>
-      <p align="center">
-        <a href="https://play-lh.googleusercontent.com/NVeXENSwU9NQzrMYVCMcGY1vkedTZNpv4wzlS1wWNkJLVrYrH5jGPlK_IqmwcHZHNZJQgh-0BbqXh9d2mq9_lg=w526-h296">
-          <img src="https://play-lh.googleusercontent.com/NVeXENSwU9NQzrMYVCMcGY1vkedTZNpv4wzlS1wWNkJLVrYrH5jGPlK_IqmwcHZHNZJQgh-0BbqXh9d2mq9_lg=w526-h296" width="95%" alt="Asterine quick tools preview" />
-        </a>
-      </p>
-      <p align="center">
-        <a href="https://play-lh.googleusercontent.com/-03nkU_utYjLcBUc0gDD7QOX5BfL8C-6AuKfEnhZBLLauRcvdoxJhDN6lJM7UgTbtt_b6owQLFXbyubZt2Lt4Q=w526-h296">
-          <img src="https://play-lh.googleusercontent.com/-03nkU_utYjLcBUc0gDD7QOX5BfL8C-6AuKfEnhZBLLauRcvdoxJhDN6lJM7UgTbtt_b6owQLFXbyubZt2Lt4Q=w526-h296" width="95%" alt="Asterine document tools preview" />
-        </a>
-      </p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">PasteFix</h3>
@@ -85,10 +75,10 @@ Applications developed and released for public distribution.
           <img src="https://img.shields.io/badge/Microsoft_Store-View_App-0078D4?style=for-the-badge&logo=microsoft" alt="View PasteFix on Microsoft Store" />
         </a>
       </p>
+      <p align="center"><strong>App preview</strong></p>
       <p align="center">
-        <a href="https://apps.microsoft.com/detail/9NP6934XM9S8?hl=en-us&gl=US&ocid=pdpshare">Open the official Microsoft Store listing</a>
+        <img src="pastefix-preview.png" width="95%" alt="PasteFix Windows desktop application screenshot" />
       </p>
-      <p><em>Preview image intentionally omitted until an official PasteFix screenshot is available, so the profile does not display an unrelated or inaccurate image.</em></p>
     </td>
   </tr>
 </table>GitHub Overview
@@ -109,4 +99,5 @@ Applications developed and released for public distribution.
     <img src="https://img.shields.io/badge/PasteFix-Microsoft_Store-0078D4?style=for-the-badge&logo=microsoft" alt="PasteFix on Microsoft Store" />
   </a>
 </p><div align="center">
-  <sub>Building, learning, and shipping softwa
+  <sub>Building, learning, and shipping software.</sub>
+</div>
